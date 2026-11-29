@@ -15,8 +15,7 @@ Add it in a JetBrains IDE under **Settings/Preferences → Plugins → ⚙ → M
 | Plugin | Version | Download |
 |--------|---------|----------|
 | Armeria (`com.linecorp.armeria`) | 0.5.2 | [GitHub Release asset](https://github.com/nise-nabe/armeria-intellij-plugin/releases/download/v0.5.2/armeria-intellij-plugin-0.5.2.zip) |
-
-TypeSpec Support is not listed yet because `nise-nabe/typespec-intellij-plugin` currently has no GitHub Release asset.
+| TypeSpec Support (`com.example.typespec`) | 0.3.0 | [GitHub Release asset](https://github.com/nise-nabe/typespec-intellij-plugin/releases/download/v0.3.0/TypeSpecPlugin-0.3.0.zip) |
 
 ## Updating the registry
 
