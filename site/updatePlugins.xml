@@ -5,4 +5,9 @@
     <name>Armeria</name>
     <description>IntelliJ IDEA plugin for the Armeria microservice framework. Discover annotated services and client calls, inspect duplicate routes, generate Armeria projects, and run Armeria servers from the IDE.</description>
   </plugin>
+  <plugin id="com.example.typespec" url="https://github.com/nise-nabe/typespec-intellij-plugin/releases/download/v0.3.0/TypeSpecPlugin-0.3.0.zip" version="0.3.0">
+    <idea-version since-build="262.0" />
+    <name>TypeSpec Support</name>
+    <description>TypeSpec language support for IntelliJ Platform IDEs, including syntax highlighting, TypeSpec Language Server integration, project creation and emit workflows, package metadata inspections, and tspconfig.yaml schema support.</description>
+  </plugin>
 </plugins>
