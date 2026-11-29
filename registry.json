@@ -7,6 +7,14 @@
       "url": "https://github.com/nise-nabe/armeria-intellij-plugin/releases/download/v0.5.2/armeria-intellij-plugin-0.5.2.zip",
       "sinceBuild": "262",
       "description": "IntelliJ IDEA plugin for the Armeria microservice framework. Discover annotated services and client calls, inspect duplicate routes, generate Armeria projects, and run Armeria servers from the IDE."
+    },
+    {
+      "id": "com.example.typespec",
+      "name": "TypeSpec Support",
+      "version": "0.3.0",
+      "url": "https://github.com/nise-nabe/typespec-intellij-plugin/releases/download/v0.3.0/TypeSpecPlugin-0.3.0.zip",
+      "sinceBuild": "262.0",
+      "description": "TypeSpec language support for IntelliJ Platform IDEs, including syntax highlighting, TypeSpec Language Server integration, project creation and emit workflows, package metadata inspections, and tspconfig.yaml schema support."
     }
   ]
 }
