@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugins>
+  <plugin id="com.linecorp.armeria" url="https://github.com/nise-nabe/armeria-intellij-plugin/releases/download/v0.5.2/armeria-intellij-plugin-0.5.2.zip" version="0.5.2">
+    <idea-version since-build="262" />
+    <name>Armeria</name>
+    <description>IntelliJ IDEA plugin for the Armeria microservice framework. Discover annotated services and client calls, inspect duplicate routes, generate Armeria projects, and run Armeria servers from the IDE.</description>
+  </plugin>
+</plugins>
